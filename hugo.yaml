@@ -1,3 +1,53 @@
 baseURL: https://example.org/
 languageCode: en-us
-title: My New Hugo Site
+title: Manuel Barbosa
+theme: PaperMod
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: true
+buildExpired: true
+pygmentsUseClasses: true
+
+params:
+  env: production
+  description: "future description"
+  keywords: [Blog, Technology, Programming, DevOps, Cloud]
+  author: Manuel Barbosa
+  defaultTheme: dark
+  disableThemeToggle: false
+  
+  # Homepage info
+  homeInfoParams:
+    Title: "Hi there!"
+    Content: "Welcome to my blog! This is where I'll put a cool description soon..."
+  
+  # Social icons
+  socialIcons:
+    - name: github
+      url: "https://github.com/manuel-barbosaa"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/manuel-barbosa/"
+ 
+  # Display options
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+
+# Menu configuration
+menu:
+  main:
+    - identifier: home
+      name: Home
+      url: /
+      weight: 10
+    - identifier: posts
+      name: Blog
+      url: /posts/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
